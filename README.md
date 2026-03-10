@@ -1,0 +1,2 @@
+# Praktikum-Komsada
+Menggunakan R 
